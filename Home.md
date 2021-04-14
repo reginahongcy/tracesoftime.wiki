@@ -1,1 +1,1 @@
-Welcome to the tracesoftime wiki!
+Welcome to the Traces of Time wiki! Head over to the [Developer's Log](https://github.com/reginahongcy/tracesoftime/wiki/Developer's-Log) to learn more about the process behind developing this project.  
