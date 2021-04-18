@@ -47,6 +47,27 @@
 - **April 6:** Final capstone class, lots of helpful feedback. Website crashed after class while I was making edits. Archive.php did not display cards correctly. Re-enqueued Bootstrap stylesheet which solved the issue.
 - **April 9 - 10:** Incorporated classmates' feedback. Added reading suggestions, adjusted font size, removed confusing links between posts, removed comments.
 - **April 15 - 20:** Tidy up documentation, prepare for presentation.
+    - **April 18:** Finally got search results to display as cards. Created a search.php file using relevant code from index.php. Replaced the following: 
+```php
+if ( have_posts() ) {
+
+		$i = 0;
+
+		while ( have_posts() ) {
+			$i++;
+			if ( $i > 1 ) {
+				echo '<hr class="post-separator styled-separator is-style-wide section-inner" aria-hidden="true" />';
+			}
+			the_post();
+
+			get_template_part( 'template-parts/content', get_post_type() );
+
+		}
+	} elseif ( is_search() ) {
+		?>
+```
+with the code from my archive.php file. This also made something interesting happen - commas started being ignored as characters in the search results. When I searched for "233, Bencoolen Street" previously, street addresses that didn't have that comma would not be displayed. With my adapted code, however, even street addresses without that comma are now being displayed.
+
 - **April 21:** Capstone defense!
     
  
